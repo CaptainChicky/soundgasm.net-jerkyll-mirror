@@ -55,11 +55,7 @@ urls = [
     # hotaudio with explicit speed override:
     # ("https://hotaudio.net/u/SweetnEvil86/Your-Former-Teacher-Rewards-You-For-Being-a-Good-Boy", 1.0),
 
-    "https://whyp.it/tracks/f4m-bad-coach-disciplines-naughty-girl-short-stude-ZPfpz79viQq2",
-    "https://whyp.it/tracks/f4m-bad-coach-disciplines-naughty-girl-short-colle-ZFeYBD7UHeQO",
-    "https://whyp.it/tracks/nyotaimori-f4a-short-no-sex-delivery-yU2C9ziSq8N5",
-    "https://whyp.it/tracks/f4f-mesmerized-by-her-golden-eyes-hypnosis-lamia-s-u9fYAkfGrdY5",
-    "https://whyp.it/tracks/f4m-mesmerized-by-her-golden-eyes-hypnosis-lamia-s-jurXnTH4ZwJv"
+    "https://audiochan.com/a/FekmeFSA46UsJa3WO7"
 ]
 
 
